@@ -5,3 +5,4 @@
 - 2024-04-04: style landing page
 - 2024-04-05: update contract compiler
 - 2024-04-07: add tests for the allowlist
+- 2024-04-07: update README with setup instructions
