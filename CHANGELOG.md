@@ -7,3 +7,4 @@
 - 2024-04-07: add tests for the allowlist
 - 2024-04-07: update README with setup instructions
 - 2024-04-09: optimize tokenURI loop
+- 2024-04-09: optimize tokenURI loop
