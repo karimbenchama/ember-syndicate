@@ -11,3 +11,4 @@
 - 2024-04-09: add events for tracking
 - 2024-04-22: update license headers
 - 2024-04-23: add frontend skeleton
+- 2024-04-23: wire up wallet connect
